@@ -12,6 +12,10 @@ export default defineConfig([
     extends: ["js/recommended"],
     languageOptions: { globals: { ...globals.browser, ...globals.node } },
   },
+  {
+    files: ["test/**/*.js"],
+    languageOptions: { globals: globals.mocha },
+  },
   tseslint.configs.recommended,
   {
     files: ["**/*.json"],
