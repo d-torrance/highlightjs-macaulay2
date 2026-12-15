@@ -29,3 +29,19 @@ jobs:
           sudo apt-get -y --no-install-recommends install macaulay2
           npm run update
           git diff --exit-code src/languages/macaulay2.js
+
+  test-oldest-highlightjs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+      - name: Install dependencies
+        run: npm clean-install
+      - name: Install oldest supported highlight.js
+        run: |
+          version=$(node -p 'require("./package.json").peerDependencies["highlight.js"].replace(/^\^/, "")')
+          npm install --no-save "highlight.js@$version"
+      - name: Test
+        run: npm run test
