@@ -1,3 +1,14 @@
+## version 0.7.0
+
+- Release date: 2026-12-15
+- Declare the package as an ES module (`require` still works on Node 20
+  and later)
+- Widen the highlight.js peer dependency range to `^11.8.0`
+- Run the markup test with mocha against the installed highlight.js
+- Test against the oldest supported highlight.js in CI
+- Build with a rollup config instead of a custom script
+- Update some JavaScript dependencies
+
 ## version 0.6.3
 
 - Release date: 2026-11-26
