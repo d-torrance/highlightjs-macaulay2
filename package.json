@@ -12,7 +12,7 @@
     "pretest": "npm run build",
     "test": "npm run typecheck && mocha",
     "typecheck": "tsc --project test/types",
-    "update": "make update",
+    "update": "M2 --script generate-grammar/generate-grammar.m2",
     "format": "prettier --write .",
     "lint": "prettylint . && eslint ."
   },
