@@ -3,6 +3,7 @@
   "version": "0.6.3",
   "author": "Doug Torrance",
   "description": "highlight.js syntax definition for Macaulay2",
+  "type": "module",
   "main": "src/languages/macaulay2.js",
   "types": "types/highlightjs-macaulay2.d.ts",
   "scripts": {
