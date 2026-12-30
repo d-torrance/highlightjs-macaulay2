@@ -3,7 +3,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 import { globSync } from "glob";
 import "should";
-import hljs from "highlight.js/lib/core";
+import hljs from "highlight.js";
 import macaulay2 from "../dist/macaulay2.es.min.js";
 
 hljs.registerLanguage("macaulay2", macaulay2);
